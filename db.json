@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ethiopian Yirgacheffe",
+      "category": "coffee",
+      "price": 12.99,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b3f2?w=500&h=500&fit=crop",
+      "description": "Cafea proaspătă din Etiopia cu note florale și fructate. O alegere elegantă pentru dimineți rafinate. Aromă complexă cu final delicat de lămâie și bergamotă.",
+      "details": "Origine: Etiopia | Prajire: Ușoară | Aciditate: Medie-Înaltă | Notă: 8.5/10",
+      "rating": 4.5
+    },
+    {
+      "id": 2,
+      "name": "Colombian Geisha",
+      "category": "coffee",
+      "price": 18.50,
+      "image": "https://images.unsplash.com/photo-1447933601403-0c6688e566e6?w=500&h=500&fit=crop",
+      "description": "Una dintre cele mai rare și căutate cafele din lume. Sabor sofisticat cu note de cacao, flori și fructe tropicale. Perfecțiune în fiecare ceașcă.",
+      "details": "Origine: Panama | Prajire: Medie | Aciditate: Joasă | Notă: 9.2/10",
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "name": "Brazilian Santos",
+      "category": "coffee",
+      "price": 10.99,
+      "image": "https://images.unsplash.com/photo-1577820643272-265dd4b8c07f?w=500&h=500&fit=crop",
+      "description": "Cafea braziliană robustă cu note de cacao și alune. Gust plin și echilibrat perfect pentru dimineți energice. Aciditate joasă, corp bogat și lung.",
+      "details": "Origine: Brazilia | Prajire: Medie-Închisă | Aciditate: Joasă | Notă: 8.1/10",
+      "rating": 4.3
+    },
+    {
+      "id": 4,
+      "name": "Kenyan AA",
+      "category": "coffee",
+      "price": 14.50,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b3f2?w=500&h=500&fit=crop",
+      "description": "Cafea din Kenya cu note de afine și negustă complexă. Aciditate viu, sabor intens și persistent. Ideal pentru cineștii de cafea care apreciază subtilitatea.",
+      "details": "Origine: Kenya | Prajire: Medie | Aciditate: Înaltă | Notă: 8.7/10",
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "name": "Sumatra Mandheling",
+      "category": "coffee",
+      "price": 11.99,
+      "image": "https://images.unsplash.com/photo-1447933601403-0c6688e566e6?w=500&h=500&fit=crop",
+      "description": "Cafea indoneziană cu corp plin și aciditate joasă. Note de cacao, fructe prună și pământ bogat. Gust viu și memorabil pentru amatori.",
+      "details": "Origine: Indonezia | Prajire: Închisă | Aciditate: Joasă | Notă: 8.4/10",
+      "rating": 4.4
+    },
+    {
+      "id": 6,
+      "name": "Guatemala Antigua",
+      "category": "coffee",
+      "price": 13.50,
+      "image": "https://images.unsplash.com/photo-1577820643272-265dd4b8c07f?w=500&h=500&fit=crop",
+      "description": "Cafea din Guatemala cu note de cacao și condimente. Gust smoky ușor și aromă complexă. Ideală pentru cei care iubesc cafele pline de caracter.",
+      "details": "Origine: Guatemala | Prajire: Medie-Închisă | Aciditate: Medie | Notă: 8.5/10",
+      "rating": 4.5
+    },
+    {
+      "id": 7,
+      "name": "Green Matcha Premium",
+      "category": "tea",
+      "price": 9.99,
+      "image": "https://images.unsplash.com/photo-1597318861892-6e746fa85c61?w=500&h=500&fit=crop",
+      "description": "Matcha premium din Japonia - praf fin verde vibrant. Antioxidanți naturali și energie calmă fără agitație. Gust terestru cu note ușor amilacee și florale.",
+      "details": "Origine: Japonia | Culoare: Verde bogat | Grad: Premium | Notă: 8.8/10",
+      "rating": 4.7
+    },
+    {
+      "id": 8,
+      "name": "Oolong Tie Guan Yin",
+      "category": "tea",
+      "price": 11.50,
+      "image": "https://images.unsplash.com/photo-1597318861892-6e746fa85c61?w=500&h=500&fit=crop",
+      "description": "Ceaiul chinezesc celebru cu aroma florală intens. Replini de note de orhidee și fructe exotice. O experiență de degustare extraordinară la fiecare infuzie.",
+      "details": "Origine: China | Tip: Oolong Semifermentat | Grad: Grade 1 | Notă: 8.9/10",
+      "rating": 4.8
+    },
+    {
+      "id": 9,
+      "name": "Darjeeling First Flush",
+      "category": "tea",
+      "price": 13.99,
+      "image": "https://images.unsplash.com/photo-1597318861892-6e746fa85c61?w=500&h=500&fit=crop",
+      "description": "Ceaiul negru din Himalaya cu note de flori și fructe. Culoare aurie, gust delicat și sofisticat. Primul cules al anului, calitate premium din Darjeeling.",
+      "details": "Origine: India (Darjeeling) | Tip: Black Tea | Cules: Primăvară | Notă: 8.6/10",
+      "rating": 4.6
+    },
+    {
+      "id": 10,
+      "name": "Jasmine Pearl",
+      "category": "tea",
+      "price": 8.99,
+      "image": "https://images.unsplash.com/photo-1597318861892-6e746fa85c61?w=500&h=500&fit=crop",
+      "description": "Ceai alb cu perle de iasomie naturală. Aroma delicioasă de flori proaspete combinate cu gust ușor și plăcut. Perfect pentru relaxare și meditație după o zi lungă.",
+      "details": "Origine: China (Fujian) | Tip: Green Tea | Infuzie: 3-5 minute | Notă: 8.3/10",
+      "rating": 4.4
+    },
+    {
+      "id": 11,
+      "name": "Peppermint Twist",
+      "category": "tea",
+      "price": 7.99,
+      "image": "https://images.unsplash.com/photo-1597318861892-6e746fa85c61?w=500&h=500&fit=crop",
+      "description": "Ceai de mentă și papermint natural fără artificii sau aditivi. Aroma proaspătă și revigorantă. Perfect pentru după masă sau relaxare serii.",
+      "details": "Origine: Amestecare Premium Naturală | Tip: Herbal Tea | Beneficii: Digestie | Notă: 8.2/10",
+      "rating": 4.3
+    },
+    {
+      "id": 12,
+      "name": "White Peony",
+      "category": "tea",
+      "price": 10.50,
+      "image": "https://images.unsplash.com/photo-1597318861892-6e746fa85c61?w=500&h=500&fit=crop",
+      "description": "Ceaiul alb din China cu aroma delicată și gust ușor dulceag. Boghății și nobil, perfect pentru degustare atentă. Beneficii antioxidante maxime.",
+      "details": "Origine: China (Fujian) | Tip: White Tea | Procesare: Tradițională | Notă: 8.7/10",
+      "rating": 4.7
+    }
+  ]
+}
